@@ -5,6 +5,6 @@ y = gaussmf(x,params)
 
 # Description
 y = gaussmf(x,params) returns fuzzy membership values computed using the following Gaussian membership function:
-[f1]
+![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,c,\sigma)=e^(-\frac{x-c}{\sigma^2})
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,c,\sigma)=e^{(-\frac{(x-c)^2}{2\sigma^2})}
