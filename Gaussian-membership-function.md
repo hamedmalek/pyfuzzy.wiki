@@ -1,0 +1,10 @@
+This function computes fuzzy membership values using a Gaussian membership function.
+
+# Syntax
+y = gaussmf(x,params)
+
+# Description
+y = gaussmf(x,params) returns fuzzy membership values computed using the following Gaussian membership function:
+[f1]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,c,\sigma)=e^(-\frac{x-c}{\sigma^2})
