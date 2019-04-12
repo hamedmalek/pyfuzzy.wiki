@@ -16,4 +16,4 @@ Membership values are computed for each input value in x.
 
     y = pimf(0.0, [1.0, 4.0, 5.0, 10.0])
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\begin{bmatrix}\1&2&3\\[0.3em]4&5&6\end{bmatrix}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\begin{bmatrix}1&2&3\\[0.3em]4&5&6\end{bmatrix}
