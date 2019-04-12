@@ -6,7 +6,7 @@ y = pimf(x,params)
 # Description
 y = pimf(x,params) returns fuzzy membership values computed using a spline-based pi-shaped membership function. This membership function is the product of an smf functions and a zmf function, and is given by:
 
-
+![f1]
 
 To specify the a, b, c, and d parameters, use params.
 
@@ -15,3 +15,5 @@ Membership values are computed for each input value in x.
 # Example
 
     y = pimf(0.0, [1.0, 4.0, 5.0, 10.0])
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\begin{bmatrix}\1 & 2 & 3 \\[0.3em] 4 & 5 & 6 \end{bmatrix}
