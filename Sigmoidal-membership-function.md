@@ -15,4 +15,4 @@ To specify a and c, use params.
 # Example
     y = sigmf(x,[1 3]);
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,a,c)={1\over%20{1%20+%20{e^{-a(x-c)}}}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,a,c)={1\over%20{1%20%2B%20{e^{-a(x-c)}}}}
