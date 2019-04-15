@@ -13,4 +13,4 @@ To specify the standard dividing parametres, a, b and c for the Triangular funct
 # Example
     y = trimf (x,[2 5 8]);
 
-[f1]: ![](images/trimf.PNG)
+[f1]: !<img src="https://github.com/hamedmalek/pyfuzzy/blob/master/images/Trimf.PNG" width="400" />
