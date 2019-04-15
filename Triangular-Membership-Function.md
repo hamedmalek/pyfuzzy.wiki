@@ -11,5 +11,5 @@ y = trimf(x,params) returns fuzzy membership values computed using the following
 To specify the standard dividing parametres, a, b and c for the Triangular function, use params.
 
 # Example
-    y = trimf (x,[2 5 8]);
+    y = trimf (x,[2, 5, 8]);
 
