@@ -8,9 +8,9 @@ y = trimf(x,params) returns fuzzy membership values computed using the following
 
 ![f1]
 
-To specify the standard deviation, σ, and mean, c, for the Gaussian function, use params.
+To specify the standard dividing parametres, a, b and c for the Triangular function, use params.
 
 # Example
-    y = trimf (x,[2 5]);
+    y = trimf (x,[2 5 8]);
 
 [f1]: ![](images/trimf.PNG)
