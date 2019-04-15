@@ -4,7 +4,7 @@ This function computes fuzzy membership values using a Triangular Membership Fun
 y = trimf(x,params)
 
 # Description
-y = trimf(x,params) returns fuzzy membership values computed using the following Gaussian membership function:
+y = trimf(x,params) returns fuzzy membership values computed using the following Triangular Membership Function:
 
 ![f1]
 
