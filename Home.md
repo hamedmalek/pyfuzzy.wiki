@@ -3,6 +3,8 @@ Welcome to the pyfuzzy wiki!
 # Documentation
 ## Fuzzy Membership Functions
 * [[Gaussian Membership Function]]
+* [[Pi shaped membership function]]
 * [[Sigmoidal membership function]]
 * [[Triangular Membership Function]]
 * [[Trapezoidal Membership Function]]
+* [[Triangular Membership Function]]
