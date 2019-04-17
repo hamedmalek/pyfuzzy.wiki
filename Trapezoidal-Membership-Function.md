@@ -11,7 +11,7 @@ The trapezoidal curve is a function of a vector, x, and depends on four scalar p
  
 or, more compactly, by
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\max\left(\min\left(\frac{x-a}{b-a},1,\frac{d-x}{d-c}\right),o\right)
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x ; a, b, c, d)=\max \left(\min \left(\frac{x-a}{b-a}, 1, \frac{d-x}{d-c}\right), o\right)
  
 The parameters a and d locate the "feet" of the trapezoid and the parameters b and c locate the "shoulders." 
 
