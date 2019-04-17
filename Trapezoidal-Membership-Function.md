@@ -18,6 +18,6 @@ The parameters a and d locate the "feet" of the trapezoid and the parameters b a
 # Example
 y = trapmf(x, [1 5 7 8])
 
-[f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\\left{0,\hspace[]{10}x\\leq{a}\vspace[]{15}\\\\{\frac{x-a}{b-a},\hspace[]{20}a\\leq{x}\\leq{b}}\\\\{1,\hspace[]{0}b\\leq{x}\\leq{c}}\\\\{\frac{d-x}{d-c},c\\leq{x}\\leq{d}}\\\\{0,d\\leq{x}}\right\}
+[f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\\left{0,\hspace[]{40}x\\leq{a}\vspace[]{15}\\\\{\frac{x-a}{b-a},\hspace[]{15}a\\leq{x}\\leq{b}}\\\\{1,\hspace[]{43}b\\leq{x}\\leq{c}}\\\\{\frac{d-x}{d-c},c\\leq{x}\\leq{d}}\\\\{0,d\\leq{x}}\right\}
 
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=f(x;a,b,c,d)=\max\left(\min\left(\frac{x-a}{b-a},1,\frac{d-x}{d-c}\right),o\right)
