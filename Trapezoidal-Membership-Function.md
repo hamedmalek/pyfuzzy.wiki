@@ -7,7 +7,7 @@ y = trapmf(x, [a b c d])
 # Description
 The trapezoidal curve is a function of a vector, x, and depends on four scalar parameters a, b, c, and d, as given by
 
-![f1]
+<img src="https://github.com/hamedmalek/pyfuzzy/blob/master/images/tramp.jpg" width="400" />
  
 or, more compactly, by
 
