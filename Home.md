@@ -5,3 +5,4 @@ Welcome to the pyfuzzy wiki!
 * [[Gaussian Membership Function]]
 * [[Sigmoidal membership function]]
 * [[Triangular Membership Function]]
+* [[Trapezoidal Membership Function]]
