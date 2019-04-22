@@ -8,3 +8,4 @@ Welcome to the pyfuzzy wiki!
 * [[Triangular Membership Function]]
 * [[Trapezoidal Membership Function]]
 * [[Triangular Membership Function]]
+* [[Z-shaped membership function]]
