@@ -9,6 +9,7 @@ Welcome to the pyfuzzy wiki!
 * [[Trapezoidal Membership Function]]
 * [[Triangular Membership Function]]
 * [[Z-shaped membership function]]
+* [[S-shaped membership function]]
 ## Fuzzy Set Operations
 * [[Standard Complement]]
 * [[intersection product]]
