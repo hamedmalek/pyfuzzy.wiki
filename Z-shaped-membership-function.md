@@ -18,4 +18,4 @@ Membership values are computed for each input value in x.
 
 y = zmf(x,[3 7])
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,c,\sigma)=1\leq a
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=1 if  x\leq a
