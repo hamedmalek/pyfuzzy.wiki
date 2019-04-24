@@ -28,7 +28,7 @@ Membership values are computed for each input value in x.
 
 y = smf(x,[1 8])
 
-[f1]:http://chart.apis.google.com/chart?cht=tx&chl=0 if (x\leq a)
+[f1]:http://chart.apis.google.com/chart?cht=tx&chl=0%20if%20(x\leq%20a)
 
 [f2]:http://chart.apis.google.com/chart?cht=tx&chl=2{{\frac{x-a}{b-a}}^{2}}if(a\leq%20x\leq%20{\frac{b+a}{2}}%20)
 
