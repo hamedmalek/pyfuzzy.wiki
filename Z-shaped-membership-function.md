@@ -6,9 +6,9 @@ y = zmf(x,params)
 
 # Description
 
-y = zmf(x,params) returns fuzzy membership values computed using the spline-based Z-shaped membership function given by:
+y = zmf(x,params) returns fuzzy membership values computed using the spline-based Z-shaped membership function.
 
-zmf(x,a,b)=
+y =
 
 ![f1]
 
