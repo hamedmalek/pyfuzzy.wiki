@@ -13,3 +13,4 @@ Welcome to the pyfuzzy wiki!
 ## Fuzzy Set Operations
 * [[Standard Complement]]
 * [[intersection product]]
+* [[Intersection min]]
