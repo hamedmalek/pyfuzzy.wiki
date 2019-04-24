@@ -9,6 +9,7 @@ y = zmf(x,params)
 y = zmf(x,params) returns fuzzy membership values computed using the spline-based Z-shaped membership function given by:
 
 ![f1]
+![f2]
 
 To specify the a and b parameters, use params.
 
@@ -20,3 +21,4 @@ y = zmf(x,[3 7])
 
 [f1]:http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1%20if%20x\leq%20a
 
+[f2]:http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1-{2{({\frac{x-a}{b-a})}^{2}}} if( x\geq a) and ({x\leq {\frac{a+b}{2}}})
