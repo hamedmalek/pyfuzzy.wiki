@@ -17,5 +17,6 @@ Membership values are computed for each input value in x.
 # Example
 
 y = zmf(x,[3 7])
-[f1]=http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1%20if%20x\leq%20a
+
+[f1]:http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1%20if%20x\leq%20a
 
