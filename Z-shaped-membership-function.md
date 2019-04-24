@@ -17,3 +17,5 @@ Membership values are computed for each input value in x.
 # Example
 
 y = zmf(x,[3 7])
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,c,\sigma)=e^{(-\frac{(x-c)^2}{2\sigma^2})}
