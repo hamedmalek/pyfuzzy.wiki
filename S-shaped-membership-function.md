@@ -2,11 +2,11 @@ This function computes fuzzy membership values using a spline-based S-shaped mem
 
 This membership function is related to the zmf and pimf membership functions.
 
-#Syntax
+# Syntax
 
 y = smf(x,params)
 
-#Description
+# Description
 
 y = smf(x,params) returns fuzzy membership values computed using the spline-based S-shaped membership function given by:
 
