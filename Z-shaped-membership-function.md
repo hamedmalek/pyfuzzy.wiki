@@ -22,4 +22,4 @@ y = zmf(x,[3 7])
 
 [f1]:http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1%20if%20x\leq%20a
 
-[f2]:http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1-{2{({\frac{x-a}{b-a})}^{2}}}if( x\geq a) and ({x\leq {\frac{a+b}{2}}})
+[f2]:http://chart.apis.google.com/chart?cht=tx&chl=zmf(x,a,b)=1-{2{({\frac{x-a}{b-a})}^{2}}}%20if(%20x\geq%20a)%20and%20({x\leq%20{\frac{a+b}{2}}})
