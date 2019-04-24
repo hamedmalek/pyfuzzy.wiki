@@ -34,4 +34,4 @@ y = smf(x,[1 8])
 
 [f3]:http://chart.apis.google.com/chart?cht=tx&chl=1-2{{\frac{x-b}{b-a}}^{2}}if({\frac{a+b}{2}}\leq%20x\leq%20b%20)
 
-[f4]:http://chart.apis.google.com/chart?cht=tx&chl=0%20if%20(x\geq%20b)
+[f4]:http://chart.apis.google.com/chart?cht=tx&chl=1%20if%20(x\geq%20b)
