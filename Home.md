@@ -11,3 +11,4 @@ Welcome to the pyfuzzy wiki!
 * [[Z-shaped membership function]]
 ## Fuzzy Set Operations
 * [[Standard Complement]]
+* [[intersection product]]
