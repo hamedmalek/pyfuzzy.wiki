@@ -28,4 +28,10 @@ Membership values are computed for each input value in x.
 
 y = smf(x,[1 8])
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f(x,c,\sigma)=e^{(-\frac{(x-c)^2}{2\sigma^2})}
+[f1]: 
+
+[f2]:http://chart.apis.google.com/chart?cht=tx&chl=2{{\frac{x-a}{b-a}}^{2}}if(a\leq%20x\leq%20{\frac{b+a}{2}}%20)
+
+[f3]:http://chart.apis.google.com/chart?cht=tx&chl=1-2{{\frac{x-b}{b-a}}^{2}}if({\frac{a+b}{2}}\leq%20x\leq%20b%20)
+
+[f4]:
