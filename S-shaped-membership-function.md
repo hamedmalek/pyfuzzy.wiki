@@ -24,7 +24,7 @@ To specify the a and b parameters, use params.
 
 Membership values are computed for each input value in x.
 
-#Example
+# Example
 
 y = smf(x,[1 8])
 
