@@ -8,7 +8,7 @@ y = zmf(x,params)
 
 y = zmf(x,params) returns fuzzy membership values computed using the spline-based Z-shaped membership function.
 
-y =
+y = zmf(x,a,b) =
 
 ![f1]
 
