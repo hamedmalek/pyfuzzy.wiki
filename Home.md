@@ -14,3 +14,4 @@ Welcome to the pyfuzzy wiki!
 * [[Standard Complement]]
 * [[intersection product]]
 * [[Intersection min]]
+* [[mf2dict]]
