@@ -15,3 +15,4 @@ Welcome to the pyfuzzy wiki!
 * [[intersection product]]
 * [[Intersection min]]
 * [[mf2dict]]
+* [[union max]]
