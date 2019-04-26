@@ -16,3 +16,4 @@ Welcome to the pyfuzzy wiki!
 * [[Intersection min]]
 * [[mf2dict]]
 * [[union max]]
+* [[catersian product]]
