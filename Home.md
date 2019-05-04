@@ -18,3 +18,4 @@ Welcome to the pyfuzzy wiki!
 * [[mf2dict]]
 * [[union max]]
 * [[catersian product]]
+* [[Union Algebra]]
