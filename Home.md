@@ -10,6 +10,7 @@ Welcome to the pyfuzzy wiki!
 * [[Triangular Membership Function]]
 * [[Z-shaped membership function]]
 * [[S-shaped membership function]]
+* [[Generalized bell membership function]]
 ## Fuzzy Set Operations
 * [[Standard Complement]]
 * [[intersection product]]
