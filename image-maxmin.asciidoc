@@ -14,4 +14,5 @@ This function computes image of a fuzzy set on a fuzzy relation. It takes two ar
     B = image_maxmin(R,A);
 
 Regarding these inputs, B as the output of our function would be:
-    A = {1:1, 2:0.4}
+
+    B = {1:1, 2:0.4};
