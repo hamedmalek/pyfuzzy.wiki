@@ -9,4 +9,9 @@ B = image_maxmin(R,A) returns a fuzzy set which is the image of A projected on f
 
 
 # Example
+    R = {(1,1):0.3, (1,2):0.7, (2,1):0, (2,2):0.8, (3,1):1, (3,2):0.4}
+    A = {1:0.1, 2:0.2, 3:1}
     B = image_maxmin(R,A);
+
+Regarding these inputs, B as the output of our function would be:
+    B={1:1, 2:0.4}
