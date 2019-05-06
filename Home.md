@@ -19,3 +19,5 @@ Welcome to the pyfuzzy wiki!
 * [[union max]]
 * [[catersian product]]
 * [[Union Algebra]]
+## defuzzification Operations
+* [[image maxmin]]
