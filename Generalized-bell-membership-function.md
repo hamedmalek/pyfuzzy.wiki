@@ -12,4 +12,4 @@ y=gbellmf(X, PARAMS) returns a matrix which is the generalized bell
 
 # Example
     y= gbellmf(x,[2 5 6])
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=bell(x,a,b,c)={1\over%20{1%20%2B%20{{\left[\frac{x-c}{a}\right]^{2d}}}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=gbellmf(x,a,b,c)={1\over%20{1%20%2B%20{{\left[\frac{x-c}{a}\right]^{2d}}}}
