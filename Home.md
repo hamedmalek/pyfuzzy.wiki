@@ -21,3 +21,4 @@ Welcome to the pyfuzzy wiki!
 * [[Union Algebra]]
 ## Defuzzification Functions
 * [[image maxmin]]
+* [[Defuzzification SOM]]
