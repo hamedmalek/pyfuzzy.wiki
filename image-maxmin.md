@@ -15,4 +15,4 @@ This function computes image of a fuzzy set on a fuzzy relation. It takes two ar
 Regarding these inputs, B as the output of our function would be:
 
     B = {1:1, 2:0.4}
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=B=max_{x\in{X}}\left{\min\left{\mu_{A}(x),\mu_{R}(x,y)\right}\right}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\tilde{B}=max_{x\in{X}}\left{\min\left{\mu_{\tilde{A}}(x),\mu_{\tilde{R}}(x,y)\right}\right}
