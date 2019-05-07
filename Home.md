@@ -22,3 +22,4 @@ Welcome to the pyfuzzy wiki!
 ## Defuzzification Functions
 * [[image maxmin]]
 * [[Defuzzification SOM]]
+* [[Defuzzification LoM]]
