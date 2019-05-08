@@ -23,3 +23,4 @@ Welcome to the pyfuzzy wiki!
 * [[image maxmin]]
 * [[Defuzzification SOM]]
 * [[Defuzzification LoM]]
+* [[Defuzzification Centroid]]
