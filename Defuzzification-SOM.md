@@ -1,4 +1,4 @@
-This function compute defuzzification on fuzzy set with **SOM** method.
+This function compute defuzzification on a fuzzy set using _Small Of Maximum_ (**SOM**) method.
 
 
 # Syntax
