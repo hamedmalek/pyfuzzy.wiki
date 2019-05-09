@@ -1,5 +1,5 @@
 
-# defuzz_centroid
+# defuzz_centroid(A)
 
 Defuzzification Centroid is one of the defuzzification functions.
 
@@ -8,6 +8,7 @@ Defuzzification Centroid is one of the defuzzification functions.
 
 # Description
 
+Centroid defuzzification returns the center of area under the curve. If you think of the area as a plate of equal density, the centroid is the point along the x axis about which this shape would balance.
 
 # Example
 
