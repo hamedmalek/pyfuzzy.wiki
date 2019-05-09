@@ -1,5 +1,5 @@
 
-# defuzz_centroid(A)
+# defuzz_centroid
 
 Defuzzification Centroid is one of the defuzzification functions.
 
