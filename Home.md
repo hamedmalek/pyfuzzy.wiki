@@ -25,3 +25,4 @@ Welcome to the pyfuzzy wiki!
 * [[Defuzzification LoM]]
 * [[Defuzzification Centroid]]
 * [[lamda cut]]
+* [[defuzz_mom]]
