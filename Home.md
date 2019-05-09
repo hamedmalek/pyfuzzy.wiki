@@ -24,3 +24,4 @@ Welcome to the pyfuzzy wiki!
 * [[Defuzzification SOM]]
 * [[Defuzzification LoM]]
 * [[Defuzzification Centroid]]
+* [[lamda cut]]
