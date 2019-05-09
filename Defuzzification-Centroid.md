@@ -9,6 +9,7 @@ y=defuzz_centroid(mf1)
 # Description
 
 ![f1]
+
 Centroid defuzzification returns the center of area under the curve. If you think of the area as a plate of equal density, the centroid is the point along the x axis about which this shape would balance.The type of input fuzzy set mf1 is defined as dictionary
 
 # Example
