@@ -27,3 +27,4 @@ Welcome to the pyfuzzy wiki!
 * [[Defuzzification Centroid]]
 * [[lamda cut]]
 * [[defuzz_mom]]
+* [[image maxproduct]]
