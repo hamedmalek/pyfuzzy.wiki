@@ -14,6 +14,7 @@ Welcome to the pyfuzzy wiki!
 ## Fuzzy Set Operations
 * [[Standard Complement]]
 * [[intersection product]]
+* [[Intersection_product_main]]
 * [[Intersection min]]
 * [[mf2dict]]
 * [[union max]]
