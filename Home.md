@@ -28,3 +28,5 @@ Welcome to the pyfuzzy wiki!
 * [[lamda cut]]
 * [[defuzz_mom]]
 * [[image maxproduct]]
+## Vector Operators
+* [[dot operator]]
