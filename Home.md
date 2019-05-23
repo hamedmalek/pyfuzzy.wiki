@@ -33,3 +33,4 @@ Welcome to the pyfuzzy wiki!
 * [[dot operator]]
 * [[Cross Product]]
 * [[Slightly]]
+* [[compose_maxmin]]
