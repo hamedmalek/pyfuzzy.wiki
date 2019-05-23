@@ -1,0 +1,24 @@
+In fuzzy logic, linguistic hedges such as very, more, much, slightly, etc. can be viewed as an operator which acts on the fuzzy set to represent the meaning of its operand. This function approximates "slightly" as a linguistic hedge on the target fuzzy set using the square root operand on each item's membership value. 
+
+# Syntax
+A'= slightly(A)
+
+# Description
+The input of this function is dictionary `A` as a fuzzy set which keys are the set's items and its values are each item's membership value and as output it returns another dictionary `A'`which item memberships are the square root of memberships in `A`. 
+
+![f1]
+
+# Example
+
+The fuzzy set `A` representing cold weather in the following way:
+
+A = {1: 1, 2: 0.64, 3: 0.25, 4: 0.04}
+
+where `1` represents the highest temperature and `4` is the lowest one.
+
+`A'` as slightly cold weather shows how this function has modified the memberships to increase the contribution of mild temperatures (3 & 4) in the new fuzzy set: 
+
+A' = {1: 1, 2: 0.8, 3: 0.5, 4: 0.2}
+
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A.B^T=Max[Min(\mu_A\(x\),\mu_B\(x\)\)]  
