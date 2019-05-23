@@ -32,3 +32,4 @@ Welcome to the pyfuzzy wiki!
 ## Vector Operators
 * [[dot operator]]
 * [[Cross Product]]
+* [[Slightly]]
