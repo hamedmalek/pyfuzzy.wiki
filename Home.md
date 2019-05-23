@@ -20,6 +20,7 @@ Welcome to the pyfuzzy wiki!
 * [[union max]]
 * [[catersian product]]
 * [[Union Algebra]]
+* [[very]]
 ## Defuzzification Functions
 * [[image maxmin]]
 * [[Defuzzification SOM]]
