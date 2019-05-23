@@ -31,3 +31,4 @@ Welcome to the pyfuzzy wiki!
 * [[image maxproduct]]
 ## Vector Operators
 * [[dot operator]]
+* [[Cross Product]]
