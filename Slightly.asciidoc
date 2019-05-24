@@ -27,4 +27,4 @@ where `1` is the highest temperature and `4` is the lowest one.
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=A
 
 
-[f11]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_A'\(x\)={\mu_A\(x\)}^{\frac{1}{2}}  
+[f11]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_A%27\(x\)={\mu_A\(x\)}^{\frac{1}{2}}
