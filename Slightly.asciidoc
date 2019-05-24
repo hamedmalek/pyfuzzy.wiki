@@ -6,7 +6,7 @@ A'= slightly(A)
 # Description
 The input is a dictionary `A` as a fuzzy set and as output it returns another dictionary `A'` which is the square root of each items' membership in `A` :
 
-![f1]
+![f2]
 
 # Example
 
@@ -20,5 +20,6 @@ where `1` is the highest temperature and `4` is the lowest one.
 
 `A' = {1: 1, 2: 0.8, 3: 0.5, 4: 0.2}`
 
+[f2]: https://chart.apis.google.com/chart?cht=tx&chl=A
 
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=A
