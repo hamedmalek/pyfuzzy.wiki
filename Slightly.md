@@ -1,5 +1,3 @@
-![f11]
-
 In fuzzy logic, linguistic hedges such as very, more, much, slightly, etc. can be viewed as an operator which acts on the fuzzy set to represent the meaning of its operand. This function approximates "slightly" as a linguistic hedge on the target set using the square root operand on each item's membership value. 
 
 # Syntax
@@ -8,7 +6,7 @@ A'= slightly(A)
 # Description
 The input is a dictionary `A` as a fuzzy set and as output it returns another dictionary `A'` which is the square root of each items' membership in `A` :
 
-![f2]
+![f1]
 
 # Example
 
@@ -22,9 +20,4 @@ where `1` is the highest temperature and `4` is the lowest one.
 
 `A' = {1: 1, 2: 0.8, 3: 0.5, 4: 0.2}`
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=A
-
-[f1]: https://chart.apis.google.com/chart?cht=tx&chl=A
-
-
-[f11]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_A%27\(x\)={\mu_A\(x\)}^{\frac{1}{2}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_A%27\(x\)={\mu_A\(x\)}^{\frac{1}{2}}
