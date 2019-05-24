@@ -19,3 +19,5 @@ where `1` is the highest temperature and `4` is the lowest one.
 `A'` as slightly cold weather shows how this function has modified the memberships to increase the contribution of mild temperatures (3 & 4) in the new fuzzy set: 
 
 `A' = {1: 1, 2: 0.8, 3: 0.5, 4: 0.2}`
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\tilde{B}=max_{x\in{X}}\left{\min\left{\mu_{\tilde{A}}(x),\mu_{\tilde{R}}(x,y)\right}\right}
