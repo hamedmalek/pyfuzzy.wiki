@@ -4,7 +4,7 @@ In fuzzy logic, linguistic hedges such as very, more, much, slightly, etc. can b
 A'= slightly(A)
 
 # Description
-The input is a dictionary `A` as a fuzzy set and as output it returns another dictionary `A'` which is the square root of each items' membership in `A` . 
+The input is a dictionary `A` as a fuzzy set and as output it returns another dictionary `A'` which is the square root of each items' membership in `A` :
 
 ![f1]
 
@@ -20,4 +20,4 @@ where `1` is the highest temperature and `4` is the lowest one.
 
 `A' = {1: 1, 2: 0.8, 3: 0.5, 4: 0.2}`
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\tilde{B}=max_{x\in{X}}\left{\min\left{\mu_{\tilde{A}}(x),\mu_{\tilde{R}}(x,y)\right}\right}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_A'\(x\)={\mu_A\(x\)}^{\frac{1}{2}}  
