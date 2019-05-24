@@ -21,4 +21,4 @@ where `1` is the highest temperature and `4` is the lowest one.
 `A' = {1: 1, 2: 0.8, 3: 0.5, 4: 0.2}`
 
 
-[f1]:http://chart.apis.google.com/chart?cht=tx&chl=\mu_A'\(x\)={\mu_A\(x\)}^{\frac{1}{2}} 
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\mu_A'\(x\)={\mu_A\(x\)}^{\frac{1}{2}} 
