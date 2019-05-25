@@ -34,3 +34,4 @@ Welcome to the pyfuzzy wiki!
 * [[Cross Product]]
 * [[Slightly]]
 * [[compose_maxmin]]
+* [[compose_maxproduct]]
