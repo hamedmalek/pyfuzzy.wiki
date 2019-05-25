@@ -7,6 +7,7 @@ This function computes the composition of fuzzy relation.
 Let `R ` be a relation that relates elements from universe `X `to universe `Y `, and let `S ` be a relation that relates elements from universe `Y ` to universe `Z `. relation between `X ` and `Z ` can be calculated as follows:
 
 ![f1]
+
 The type of input fuzzy sets and the output is defined as dictionary. To obtain fuzzy relation `T ` as a composition between ralations `R ` and `S `, assume that we have a 2*2 matrix as `R ` and a 2*3 matrix as `S `, so we have a 2*3 matrix  `T ` as the composition between `R ` and `S `. For example Let `R ` and `S ` be as below:
 R =\begin{bmatrix}
 0.6 & 0.3 \\ 
