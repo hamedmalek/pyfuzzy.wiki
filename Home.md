@@ -35,3 +35,4 @@ Welcome to the pyfuzzy wiki!
 * [[Slightly]]
 * [[compose_maxmin]]
 * [[compose_maxproduct]]
+* [[Intensify]]
