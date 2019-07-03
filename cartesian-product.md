@@ -1,7 +1,7 @@
 # Cartesian product
 Let A1, A2, ..., An be fuzzy sets in U1, U2, ..., Un respectively. The Cartesian product of A1, A2, ..., An is a fuzzy set in the space U1, U2, ..., Un with the membership function as:
 
-![equation](https://chart.apis.google.com/chart?cht=tx&chl=\mu_{A_1\times%20A_2\times%20...\times%20A_n}\(X_1,\,%20X_2,\,%20...,\,%20X_n\)=min%20[\mu_{A_1}\(X_1),\,%20\mu_{A_2}\(X_2),\,%20...,\,%20\mu_{A_n}\(X_n)])
+![equation](https://chart.apis.google.com/chart?cht=tx&chl=\mu_{A_1\times A_2\times ...\times A_n}\(X_1,\, X_2,\, ...,\, X_n\)=min [\mu_{A_1}\(X_1),\,\mu_{A_2}\(X_2),\, ...,\, \mu_{A_n}\(X_n)])
 
 
 So, the Cartesian product of A1, A2, …, An are denoted by A1×A2×…×An
