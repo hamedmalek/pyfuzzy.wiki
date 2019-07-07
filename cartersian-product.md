@@ -15,9 +15,11 @@ The first and second arguments represent the reference sets and the third and fo
 The output of this function is a fuzzy relationship that is represented by the dictionary.
 
 If the function is min:
+
 ![equation](https://chart.apis.google.com/chart?cht=tx&chl=\mu_{A_1\times%20A_2\times%20...\times%20A_n}\(X_1,%20X_2,%20...,%20X_n\)=min%20[\mu_{A_1}\(X_1\),%20\mu%20_{A_2}\(X_2\),%20...,%20\mu%20_{A_n}\(X_n\)])
 
 If the function is product:
+
 ![equation](https://chart.apis.google.com/chart?cht=tx&chl=\mu_{A_1\times%20A_2\times%20...\times%20A_n}\(X_1,%20X_2,%20...,%20X_n\)=%20[\mu_{A_1}\(X_1\)\times%20%20\mu%20_{A_2}\(X_2\)\times%20%20...\times%20%20\mu%20_{A_n}\(X_n\)])
 
 
