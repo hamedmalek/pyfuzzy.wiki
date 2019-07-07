@@ -2,9 +2,9 @@
 This function calculates a Cartesian multiplication of two fuzzy sets. This function has five main arguments, The first two arguments are from the list and the next two are the dictionaries. The fifth argument is also string.
 The first and second arguments represent the reference sets and the third and fourth arguments represent the corresponding fuzzy sets of the reference set. The fifth argument also shows how to calculate the membership amount of each component that can receive one of the two "product" and "min" values.
 The output of this function is a fuzzy relationship that is represented by the dictionary.
-out = cartesian(U1, U2, A, B, “function”)
 
-![equation](https://chart.apis.google.com/chart?cht=tx&chl=\mu_{A_1\times%20A_2\times%20...\times%20A_n}\(X_1,%20X_2,%20...,%20X_n\)=min%20[\mu_{A_1}\(X_1\),%20\mu%20_{A_2}\(X_2\),%20...,%20\mu%20_{A_n}\(X_n\)])
+
+![equation](https://chart.apis.google.com/chart?cht=tx&chl=out%20=%20cartesian(U1,%20U2,%20A,%20B,%20%22function%22))
 
 
 
